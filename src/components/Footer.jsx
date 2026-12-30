@@ -19,7 +19,7 @@ const Footer = () => (
         <div>
           <p className="foot-name">Ntlakanipho Mgaguli</p>
           <p className="mono" style={{ margin: "8px 0 0" }}>
-            Final-year Computer Engineering · Cape Town
+            Computer Engineering · WebGL instructor · Tutor
           </p>
         </div>
         <nav aria-label="Footer" className="foot-links mono">

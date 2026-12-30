@@ -30,9 +30,10 @@ const Contact = () => {
       <div className="wrap contact-inner">
         <SectionHeading
           id="contact-title"
-          label="Contact"
+          designator="J5"
+          label="Contact · one wire, no forms"
           title="Close the circuit."
-          intro="Hiring for an internship or graduate role, looking for a tutor, or building something? Email reaches me directly and I reply personally."
+          intro="Hiring, learning or building something? Email reaches me directly and I reply personally: internships, tutoring requests or course ideas."
         />
 
         <a className="contact-mail" href={`mailto:${EMAIL}`}>

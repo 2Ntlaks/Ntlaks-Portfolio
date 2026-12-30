@@ -1,9 +1,19 @@
 import React from "react";
 
-const SectionHeading = ({ label, title, intro, id, dark = false }) => (
+/*
+  Every section is a header on the board (J1–J5). The designator, the
+  label and the pin count are real structure: J-number = section order.
+*/
+const SectionHeading = ({ designator, label, title, intro, id, dark = false }) => (
   <header className={`sh${dark ? " sh--dark" : ""}`}>
     <span className="sh-tag mono">
-      <span className="sh-dot" aria-hidden="true" />
+      <span className="sh-header" aria-hidden="true">
+        <i />
+        <i />
+        <i />
+        <i />
+        <b>{designator}</b>
+      </span>
       {label}
     </span>
     <h2 id={id} className="display">
